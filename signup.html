@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup - Save The Turtles!!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <img src="logo.png" alt="Ocean Conservation Logo" class="logo">
+            <div class="nav-search-wrapper">
+                <form class="search-form">
+                    <input type="text" class="search-box" placeholder="Search...">
+                    <button type="submit" class="go-button">Go</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <h1 class="page-title">Join Us and Save the Turtles!</h1>
+        <section class="content-section">
+            <form id="signupForm" onsubmit="return validateForm()">
+                <h2>Basic Information</h2>
+                <label for="fullname">Full Name:</label><br>
+                <input type="text" id="fullname" name="fullname" onblur="validateField('fullname')">
+                <span id="fullnameError"></span><br><br>
+
+                <label for="birthdate">Birthdate:</label><br>
+                <input type="date" id="birthdate" name="birthdate">
+                <span id="birthdateError"></span><br><br>
+
+                <label>Sex:</label><br>
+                <input type="radio" id="male" name="sex" value="male">
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="sex" value="female">
+                <label for="female">Female</label>
+                <span id="sexError"></span><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email">
+                <span id="emailError"></span><br><br>
+
+                <h2>Account Details</h2>
+                <label for="username">Username:</label><br>
+                <input type="text" id="username" name="username">
+                <span id="usernameError"></span><br><br>
+
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password">
+                <span id="passwordError"></span><br><br>
+
+                <label for="confirmPassword">Confirm Password:</label><br>
+                <input type="password" id="confirmPassword" name="confirmPassword">
+                <span id="confirmPasswordError"></span><br><br>
+
+                <h2>Topic Questions</h2>
+                <label for="animal">What marine animal interests you most?</label><br>
+                <select id="animal" name="animal">
+                    <option value="">-- Choose --</option>
+                    <option value="turtle">Turtle</option>
+                    <option value="dolphin">Dolphin</option>
+                    <option value="shark">Shark</option>
+                    <option value="whale">Whale</option>
+                </select>
+                <span id="animalError"></span><br><br>
+
+                <label>Select your interests in ocean conservation:</label><br>
+                <input type="checkbox" id="cleanup" name="interests" value="cleanup">
+                <label for="cleanup">Beach Cleanup</label><br>
+                <input type="checkbox" id="plastic" name="interests" value="plastic">
+                <label for="plastic">Reduce Plastic Use</label><br>
+                <input type="checkbox" id="education" name="interests" value="education">
+                <label for="education">Environmental Education</label><br>
+                <input type="checkbox" id="donation" name="interests" value="donation">
+                <label for="donation">Support Donations</label><br>
+                <span id="interestsError"></span><br><br>
+
+                <label>How often do you visit the beach?</label><br>
+                <input type="radio" id="daily" name="visit" value="daily">
+                <label for="daily">Daily</label>
+                <input type="radio" id="weekly" name="visit" value="weekly">
+                <label for="weekly">Weekly</label>
+                <input type="radio" id="monthly" name="visit" value="monthly">
+                <label for="monthly">Monthly</label>
+                <input type="radio" id="rarely" name="visit" value="rarely">
+                <label for="rarely">Rarely</label>
+                <span id="visitError"></span><br><br>
+
+                <button type="submit">Join us and save the turtles!</button>
+            </form>
+            <div id="successMessage"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ocean Conservation. All rights reserved.</p>
+        <nav>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </nav>
+        <p><a href="https://williambrentregacho.github.io/Regacho2QProject/" target="_blank">Homepage Link</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

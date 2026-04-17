@@ -1,0 +1,173 @@
+/* === Base Page Styling === */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #e0f7fa; /* Light seafoam background */
+  color: #003049; /* Deep ocean blue text */
+}
+
+/* === Header Section === */
+header {
+  background-color: #90e0ef;
+}
+
+/* === Header Layout === */
+.header-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 140px;
+  position: relative;
+}
+
+.logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  height: 120px;
+}
+
+.logo {
+  transition: transform 250ms ease;
+}
+.logo:hover {
+  transform: scale(1.06) rotate(3deg);
+}
+
+/* === Nav and Search === */
+.nav-search-wrapper {
+  text-align: center;
+}
+
+/* === Search Bar === */
+.search-form {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.search-box {
+  padding: 6px;
+  border: 1px solid #ccc;
+}
+
+.go-button {
+  padding: 6px 12px;
+  background-color: #00b4d8;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.go-button:hover {
+  background-color: #0077b6;
+} 
+
+
+/* === Main Content Layout === */
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.page-title {
+  text-align: center;
+  color: #0077b6;
+  margin-bottom: 20px;
+}
+
+.content-section, section {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+section h2, .content-section h2 {
+  color: #0096c7;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+section p, .content-section p {
+  line-height: 1.6;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+/* === Footer Section === */
+footer {
+  background-color: #90e0ef;
+  color: #003049;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+footer p a {
+  color: #003049;
+  text-decoration: underline;
+}
+
+/* === Form Styles === */
+form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+label {
+  font-weight: bold;
+  color: #003049;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+button {
+  background-color: #00b4d8;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0077b6;
+}
+
+span {
+  color: red;
+  font-size: 0.9em;
+  display: block;
+  margin-bottom: 10px;
+}
+
+#successMessage {
+  color: green;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+}
